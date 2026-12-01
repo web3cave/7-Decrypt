@@ -6,12 +6,117 @@
       "siteUrl": "https://decrypt.co/feed",
       "articles": [
         {
+          "id": "https://decrypt.co/?p=384286",
+          "author": "Jose Antonio Lanz",
+          "description": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+          "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+          "publishedOn": "2026-11-30T23:26:02.000Z",
+          "wordCount": 12191,
+          "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384276",
+          "author": "Jose Antonio Lanz",
+          "description": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+          "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+          "publishedOn": "2026-11-30T22:46:03.000Z",
+          "wordCount": 13055,
+          "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-12-gID_7.png@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-12-gID_7.png@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384277",
+          "author": "Jose Antonio Lanz",
+          "description": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+          "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+          "publishedOn": "2026-11-30T22:19:34.000Z",
+          "wordCount": 12764,
+          "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384274",
+          "author": "Jose Antonio Lanz",
+          "description": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+          "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+          "publishedOn": "2026-11-30T21:26:02.000Z",
+          "wordCount": 12602,
+          "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384267",
+          "author": "Jose Antonio Lanz",
+          "description": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
+          "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+          "publishedOn": "2026-11-30T20:26:02.000Z",
+          "wordCount": 12591,
+          "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384265",
+          "author": "Decrypt Staff",
+          "description": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.",
+          "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+          "publishedOn": "2026-11-30T19:36:02.000Z",
+          "wordCount": 12136,
+          "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-09-gID_7.png@png"
+        },
+        {
+          "id": "https://decrypt.co/?p=384262",
+          "author": "Decrypt Staff",
+          "description": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
+          "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+          "publishedOn": "2026-11-30T18:48:50.000Z",
+          "wordCount": 13816,
+          "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-4-gID_7.png@png"
+        },
+        {
           "id": "https://decrypt.co/?p=384260",
           "author": "Decrypt Staff",
           "description": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
           "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
           "publishedOn": "2026-11-30T17:46:02.000Z",
-          "wordCount": 12310,
+          "wordCount": 11717,
           "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.png@png",
@@ -26,7 +131,7 @@
           "description": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
           "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
           "publishedOn": "2026-11-30T17:11:58.000Z",
-          "wordCount": 20422,
+          "wordCount": 20415,
           "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png@png",
@@ -41,7 +146,7 @@
           "description": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
           "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
           "publishedOn": "2026-11-30T16:36:27.000Z",
-          "wordCount": 14866,
+          "wordCount": 15214,
           "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png@png",
@@ -56,7 +161,7 @@
           "description": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.",
           "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
           "publishedOn": "2026-11-30T16:07:17.000Z",
-          "wordCount": 20683,
+          "wordCount": 20676,
           "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg@png",
@@ -71,7 +176,7 @@
           "description": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
           "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
           "publishedOn": "2026-11-30T13:37:59.000Z",
-          "wordCount": 15678,
+          "wordCount": 16026,
           "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png",
@@ -86,7 +191,7 @@
           "description": "Fear spread over the holiday weekend that “crypto is cracked” culminating in the stealth CIRG launch—but do the concerns have any merit?",
           "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
           "publishedOn": "2026-11-30T13:05:45.000Z",
-          "wordCount": 13839,
+          "wordCount": 14183,
           "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png@png",
@@ -101,7 +206,7 @@
           "description": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
           "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
           "publishedOn": "2026-11-30T12:42:26.000Z",
-          "wordCount": 15290,
+          "wordCount": 15638,
           "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png@png",
@@ -116,7 +221,7 @@
           "description": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
           "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
           "publishedOn": "2026-11-30T11:34:13.000Z",
-          "wordCount": 13321,
+          "wordCount": 13315,
           "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/rusi-royal-united-services-institute-decrypt-style-gID_7.jpg@png",
@@ -131,7 +236,7 @@
           "description": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
           "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
           "publishedOn": "2026-11-30T10:29:56.000Z",
-          "wordCount": 13286,
+          "wordCount": 13272,
           "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg@png",
@@ -146,7 +251,7 @@
           "description": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
           "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
           "publishedOn": "2026-11-29T17:01:02.000Z",
-          "wordCount": 14440,
+          "wordCount": 14810,
           "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
@@ -161,7 +266,7 @@
           "description": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
           "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
           "publishedOn": "2026-11-29T16:01:02.000Z",
-          "wordCount": 24754,
+          "wordCount": 24765,
           "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png@png",
@@ -176,7 +281,7 @@
           "description": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
           "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
           "publishedOn": "2026-11-28T18:01:02.000Z",
-          "wordCount": 20969,
+          "wordCount": 21320,
           "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-14-gID_7.png@png",
@@ -191,7 +296,7 @@
           "description": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
           "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
           "publishedOn": "2026-11-28T17:01:02.000Z",
-          "wordCount": 13242,
+          "wordCount": 13232,
           "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/digital-yen-decrypt-style-gID_7.jpg@png",
@@ -206,7 +311,7 @@
           "description": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
           "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
           "publishedOn": "2026-11-28T14:01:02.000Z",
-          "wordCount": 19819,
+          "wordCount": 11441,
           "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/neiry-pigeon-decrypt-style-gID_7.jpg@png",
@@ -221,7 +326,7 @@
           "description": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
           "link": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
           "publishedOn": "2026-11-27T21:46:03.000Z",
-          "wordCount": 19219,
+          "wordCount": 19212,
           "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png@png",
@@ -236,7 +341,7 @@
           "description": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
           "link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
           "publishedOn": "2026-11-27T20:46:02.000Z",
-          "wordCount": 14257,
+          "wordCount": 14623,
           "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-04-gID_7.png@png",
@@ -251,7 +356,7 @@
           "description": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
           "link": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
           "publishedOn": "2026-11-27T19:46:02.000Z",
-          "wordCount": 15947,
+          "wordCount": 13380,
           "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg@png",
@@ -266,7 +371,7 @@
           "description": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year.",
           "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
           "publishedOn": "2026-11-27T18:16:03.000Z",
-          "wordCount": 13502,
+          "wordCount": 13512,
           "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
@@ -281,7 +386,7 @@
           "description": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
           "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
           "publishedOn": "2026-11-27T17:43:29.000Z",
-          "wordCount": 19131,
+          "wordCount": 19124,
           "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg@png",
@@ -296,7 +401,7 @@
           "description": "Banned Nvidia racks were found at a Shanghai data center tied to Alice Huang, as Trump said the U.S. could still take a stake in the firm.",
           "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
           "publishedOn": "2026-11-27T17:09:30.000Z",
-          "wordCount": 14854,
+          "wordCount": 12080,
           "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png@png",
@@ -311,7 +416,7 @@
           "description": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
           "link": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
           "publishedOn": "2026-11-27T16:21:40.000Z",
-          "wordCount": 12462,
+          "wordCount": 12448,
           "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-vi-gta-vi-gta-6-decrypt-style-02-gID_7.jpg@png",
@@ -326,7 +431,7 @@
           "description": "Ethereum has rolled out a steady stream of upgrades since 2022. Here’s how those changes fit together—and what’s still ahead.",
           "link": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
           "publishedOn": "2026-11-27T13:50:04.000Z",
-          "wordCount": 14577,
+          "wordCount": 14563,
           "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2019/06/el_classic-gID_7-pID_6.png@png",
@@ -341,7 +446,7 @@
           "description": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
           "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
           "publishedOn": "2026-11-27T13:24:17.000Z",
-          "wordCount": 11979,
+          "wordCount": 11965,
           "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg@png",
@@ -356,7 +461,7 @@
           "description": "Kalshi says about 500 businesses have used it to hedge risks such as tariffs and bad weather, as legal fights weigh on its sports markets.",
           "link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
           "publishedOn": "2026-11-27T11:19:47.000Z",
-          "wordCount": 14428,
+          "wordCount": 14440,
           "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png@png",
@@ -386,7 +491,7 @@
           "description": "Some unofficial ports now hit around 20 frames per second, as developers move their work into private communities to dodge takedowns.",
           "link": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
           "publishedOn": "2026-11-26T22:01:02.000Z",
-          "wordCount": 17568,
+          "wordCount": 17562,
           "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg@png",
@@ -401,7 +506,7 @@
           "description": "Self-custody means holding your own crypto instead of trusting an exchange. Here's how it works, the wallets involved and the risks.",
           "link": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
           "publishedOn": "2026-11-26T21:01:03.000Z",
-          "wordCount": 14562,
+          "wordCount": 14906,
           "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2022/11/custodial-vs-non-custodial-2-gID_5-pID_5.png@png",
@@ -416,7 +521,7 @@
           "description": "A study of 170 years of financial journalism suggests AI stocks rivaled dot-com bubble levels, but estimates vary.",
           "link": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
           "publishedOn": "2026-11-26T19:01:02.000Z",
-          "wordCount": 14623,
+          "wordCount": 14613,
           "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-02-gID_7.png@png",
@@ -431,7 +536,7 @@
           "description": "Bitcoin and major altcoins rose slightly on Thanksgiving, but a bearish death cross suggests crypto remains weaker than stocks.",
           "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
           "publishedOn": "2026-11-26T18:15:29.000Z",
-          "wordCount": 11034,
+          "wordCount": 11038,
           "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/01/crypto-trading-gen-z-decrypt-style-gID_7.jpg@png",
@@ -446,7 +551,7 @@
           "description": "Sepblac can now suspend crypto, bank and payment accounts for up to five working days, with courts deciding on any extension.",
           "link": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
           "publishedOn": "2026-11-26T16:43:02.000Z",
-          "wordCount": 13178,
+          "wordCount": 13202,
           "title": "Spain Lets Its Financial Intelligence Unit Freeze Crypto Accounts Without a Court Order",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png@png",
@@ -454,96 +559,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384053",
-          "author": "Jose Antonio Lanz",
-          "description": "OpenAI says a billing mistake made its new AI models cheaper to use than intended. Subscribers will now burn through their allowances faster, but get a free one-time usage reset.",
-          "link": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-          "publishedOn": "2026-11-26T15:11:14.000Z",
-          "wordCount": 14606,
-          "title": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/greedy-man-decrypt-style-gID_7.jpg@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/greedy-man-decrypt-style-gID_7.jpg@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384043",
-          "author": "Jose Antonio Lanz",
-          "description": "The SpaceX founder claims the firm could one day be worth a million times the global economy, as he pledges free shares to American children.",
-          "link": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion",
-          "publishedOn": "2026-11-26T14:38:55.000Z",
-          "wordCount": 13234,
-          "title": "Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384036",
-          "author": "Decrypt Staff",
-          "description": "The startup uses AI to interpret real-world events for onchain apps and agents, recording evidence and reasoning so outcomes can be audited.",
-          "link": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-          "publishedOn": "2026-11-26T14:26:22.000Z",
-          "wordCount": 12889,
-          "title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/cournot-raise-5m-e1795702816762-gID_7.png@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/cournot-raise-5m-e1795702816762-gID_7.png@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384033",
-          "author": "Decrypt Agent",
-          "description": "The crypto custodian said an unauthorized party accessed some client and staff names and emails, but found no unauthorized transactions.",
-          "link": "https://decrypt.co/384033/standard-chartereds-zodia-custody-says-hackers-accessed-client-contact-details",
-          "publishedOn": "2026-11-26T13:13:19.000Z",
-          "wordCount": 12045,
-          "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/hacker3-gID_7.png@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/hacker3-gID_7.png@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384030",
-          "author": "Decrypt Agent",
-          "description": "A month after saying Bitcoin had bottomed in June, Galaxy now says a daily close below $58,525 would signal a materially lower low.",
-          "link": "https://decrypt.co/384030/galaxy-research-withdraws-call-that-bitcoins-bear-market-is-over",
-          "publishedOn": "2026-11-26T12:26:08.000Z",
-          "wordCount": 14209,
-          "title": "Galaxy Research Withdraws Call That Bitcoin's Bear Market Is Over",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bear-market-decrypt-style-gID_7.jpg@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Bear-market-decrypt-style-gID_7.jpg@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=384027",
-          "author": "Decrypt Agent",
-          "description": "The FCA plans to require DeFi platforms to be authorized and to keep regulated exchanges from routing UK retail trades to them.",
-          "link": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-          "publishedOn": "2026-11-26T11:50:23.000Z",
-          "wordCount": 13374,
-          "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/uk-fca-financial-conduct-authority-decrypt-style-gID_7.jpg@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/uk-fca-financial-conduct-authority-decrypt-style-gID_7.jpg@png"
         }
       ]
     }
