@@ -1,10 +1,160 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-03T08:31:14.136Z</id>
+    <id>urn:2026-12-04T06:55:38.978Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-03T08:31:14.136Z</updated>
+    <updated>2026-12-04T06:55:38.978Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report]]></title>
+        <id>https://decrypt.co/?p=384540</id>
+        <link href="https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"/>
+        <updated>2026-12-03T22:06:03.000Z</updated>
+        <summary type="html"><![CDATA[New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections]]></title>
+        <id>https://decrypt.co/?p=384535</id>
+        <link href="https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"/>
+        <updated>2026-12-03T21:16:02.000Z</updated>
+        <summary type="html"><![CDATA[Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks]]></title>
+        <id>https://decrypt.co/?p=384534</id>
+        <link href="https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"/>
+        <updated>2026-12-03T20:36:28.000Z</updated>
+        <summary type="html"><![CDATA[Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.]]></summary>
+        <author>
+            <name>Decrypt Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?]]></title>
+        <id>https://decrypt.co/?p=384526</id>
+        <link href="https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly"/>
+        <updated>2026-12-03T19:38:02.000Z</updated>
+        <summary type="html"><![CDATA[A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Is Lattice-Based Cryptography? Inside Post-Quantum Security]]></title>
+        <id>https://decrypt.co/?p=384505</id>
+        <link href="https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security"/>
+        <updated>2026-12-03T18:36:02.000Z</updated>
+        <summary type="html"><![CDATA[Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics]]></title>
+        <id>https://decrypt.co/?p=384507</id>
+        <link href="https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move"/>
+        <updated>2026-12-03T18:04:54.000Z</updated>
+        <summary type="html"><![CDATA[Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears]]></title>
+        <id>https://decrypt.co/?p=384492</id>
+        <link href="https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"/>
+        <updated>2026-12-03T16:58:47.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Week, Crypto Remembered What Its Name Means]]></title>
+        <id>https://decrypt.co/?p=384485</id>
+        <link href="https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means"/>
+        <updated>2026-12-03T16:31:02.000Z</updated>
+        <summary type="html"><![CDATA[StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.]]></summary>
+        <author>
+            <name>Eli Ben-Sasson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base]]></title>
+        <id>https://decrypt.co/?p=384023</id>
+        <link href="https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"/>
+        <updated>2026-12-03T14:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.]]></summary>
+        <author>
+            <name>Decrypt Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE]]></title>
+        <id>https://decrypt.co/?p=384472</id>
+        <link href="https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"/>
+        <updated>2026-12-03T13:52:44.000Z</updated>
+        <summary type="html"><![CDATA[An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now]]></title>
+        <id>https://decrypt.co/?p=384468</id>
+        <link href="https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now"/>
+        <updated>2026-12-03T13:19:41.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.]]></summary>
+        <author>
+            <name>Tyler Warner</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography]]></title>
+        <id>https://decrypt.co/?p=384466</id>
+        <link href="https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography"/>
+        <updated>2026-12-03T11:28:20.000Z</updated>
+        <summary type="html"><![CDATA[The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto]]></title>
+        <id>https://decrypt.co/?p=384463</id>
+        <link href="https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto"/>
+        <updated>2026-12-03T11:11:40.000Z</updated>
+        <summary type="html"><![CDATA[ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography]]></title>
+        <id>https://decrypt.co/?p=384455</id>
+        <link href="https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography"/>
+        <updated>2026-12-03T10:12:22.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping]]></title>
+        <id>https://decrypt.co/?p=384452</id>
+        <link href="https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping"/>
+        <updated>2026-12-03T09:20:35.000Z</updated>
+        <summary type="html"><![CDATA[Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50]]></title>
         <id>https://decrypt.co/?p=384448</id>
@@ -223,156 +373,6 @@
         <summary type="html"><![CDATA[Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.]]></summary>
         <author>
             <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe]]></title>
-        <id>https://decrypt.co/?p=384302</id>
-        <link href="https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe"/>
-        <updated>2026-12-01T13:21:13.000Z</updated>
-        <summary type="html"><![CDATA[The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).]]></summary>
-        <author>
-            <name>Tyler Warner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware]]></title>
-        <id>https://decrypt.co/?p=384300</id>
-        <link href="https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware"/>
-        <updated>2026-12-01T13:14:14.000Z</updated>
-        <summary type="html"><![CDATA[The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K]]></title>
-        <id>https://decrypt.co/?p=384297</id>
-        <link href="https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k"/>
-        <updated>2026-12-01T11:50:50.000Z</updated>
-        <summary type="html"><![CDATA[More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining]]></title>
-        <id>https://decrypt.co/?p=384290</id>
-        <link href="https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"/>
-        <updated>2026-12-01T10:28:51.000Z</updated>
-        <summary type="html"><![CDATA[Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features]]></title>
-        <id>https://decrypt.co/?p=384286</id>
-        <link href="https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"/>
-        <updated>2026-11-30T23:26:02.000Z</updated>
-        <summary type="html"><![CDATA[A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet]]></title>
-        <id>https://decrypt.co/?p=384276</id>
-        <link href="https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets"/>
-        <updated>2026-11-30T22:46:03.000Z</updated>
-        <summary type="html"><![CDATA[Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky]]></title>
-        <id>https://decrypt.co/?p=384277</id>
-        <link href="https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats"/>
-        <updated>2026-11-30T22:19:34.000Z</updated>
-        <summary type="html"><![CDATA[The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI]]></title>
-        <id>https://decrypt.co/?p=384274</id>
-        <link href="https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"/>
-        <updated>2026-11-30T21:26:02.000Z</updated>
-        <summary type="html"><![CDATA[The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November]]></title>
-        <id>https://decrypt.co/?p=384267</id>
-        <link href="https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes"/>
-        <updated>2026-11-30T20:26:02.000Z</updated>
-        <summary type="html"><![CDATA[Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship]]></title>
-        <id>https://decrypt.co/?p=384265</id>
-        <link href="https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship"/>
-        <updated>2026-11-30T19:36:02.000Z</updated>
-        <summary type="html"><![CDATA[Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile]]></title>
-        <id>https://decrypt.co/?p=384262</id>
-        <link href="https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile"/>
-        <updated>2026-11-30T18:48:50.000Z</updated>
-        <summary type="html"><![CDATA[The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked]]></title>
-        <id>https://decrypt.co/?p=384260</id>
-        <link href="https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked"/>
-        <updated>2026-11-30T17:46:02.000Z</updated>
-        <summary type="html"><![CDATA[Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets]]></title>
-        <id>https://decrypt.co/?p=384257</id>
-        <link href="https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets"/>
-        <updated>2026-11-30T17:11:58.000Z</updated>
-        <summary type="html"><![CDATA[Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says]]></title>
-        <id>https://decrypt.co/?p=384254</id>
-        <link href="https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography"/>
-        <updated>2026-11-30T16:36:27.000Z</updated>
-        <summary type="html"><![CDATA[Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA['We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable]]></title>
-        <id>https://decrypt.co/?p=384250</id>
-        <link href="https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable"/>
-        <updated>2026-11-30T16:07:17.000Z</updated>
-        <summary type="html"><![CDATA[A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.]]></summary>
-        <author>
-            <name>Ryan Gladwin</name>
         </author>
     </entry>
 </feed>
