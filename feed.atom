@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-07T01:37:50.367Z</id>
+    <id>urn:2026-12-07T10:47:31.533Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-07T01:37:50.367Z</updated>
+    <updated>2026-12-07T10:47:31.533Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[NSA Weighs Security Clearances for AI Cryptography Research: Report]]></title>
+        <id>https://decrypt.co/?p=384661</id>
+        <link href="https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report"/>
+        <updated>2026-12-07T10:40:03.000Z</updated>
+        <summary type="html"><![CDATA[The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop]]></title>
         <id>https://decrypt.co/?p=384650</id>
@@ -363,16 +373,6 @@
         <summary type="html"><![CDATA[Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.]]></summary>
         <author>
             <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI]]></title>
-        <id>https://decrypt.co/?p=384444</id>
-        <link href="https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai"/>
-        <updated>2026-12-02T20:36:04.000Z</updated>
-        <summary type="html"><![CDATA[The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
         </author>
     </entry>
 </feed>
