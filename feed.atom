@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-08T00:12:50.606Z</id>
+    <id>urn:2026-12-08T11:30:14.354Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-08T00:12:50.606Z</updated>
+    <updated>2026-12-08T11:30:14.354Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach]]></title>
+        <id>https://decrypt.co/?p=384801</id>
+        <link href="https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"/>
+        <updated>2026-12-08T10:52:16.000Z</updated>
+        <summary type="html"><![CDATA[The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report]]></title>
+        <id>https://decrypt.co/?p=384794</id>
+        <link href="https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"/>
+        <updated>2026-12-08T10:12:57.000Z</updated>
+        <summary type="html"><![CDATA[The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens]]></title>
         <id>https://decrypt.co/?p=384774</id>
@@ -341,26 +361,6 @@
         <link href="https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"/>
         <updated>2026-12-03T21:16:02.000Z</updated>
         <summary type="html"><![CDATA[Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks]]></title>
-        <id>https://decrypt.co/?p=384534</id>
-        <link href="https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"/>
-        <updated>2026-12-03T20:36:28.000Z</updated>
-        <summary type="html"><![CDATA[Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?]]></title>
-        <id>https://decrypt.co/?p=384526</id>
-        <link href="https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly"/>
-        <updated>2026-12-03T19:38:02.000Z</updated>
-        <summary type="html"><![CDATA[A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.]]></summary>
         <author>
             <name>Jose Antonio Lanz</name>
         </author>
