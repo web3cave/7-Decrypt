@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-13T04:58:17.254Z</id>
+    <id>urn:2026-12-13T19:43:38.491Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-13T04:58:17.254Z</updated>
+    <updated>2026-12-13T19:43:38.491Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix]]></title>
+        <id>https://decrypt.co/?p=385035</id>
+        <link href="https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix"/>
+        <updated>2026-12-13T15:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How AI Is Hunting Bugs in Crypto Code and Cryptography]]></title>
         <id>https://decrypt.co/?p=385023</id>
@@ -361,16 +371,6 @@
         <link href="https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"/>
         <updated>2026-12-08T19:46:03.000Z</updated>
         <summary type="html"><![CDATA[Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect]]></title>
-        <id>https://decrypt.co/?p=384837</id>
-        <link href="https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"/>
-        <updated>2026-12-08T19:16:03.000Z</updated>
-        <summary type="html"><![CDATA[Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.]]></summary>
         <author>
             <name>Jose Antonio Lanz</name>
         </author>
