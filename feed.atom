@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-12T12:01:37.245Z</id>
+    <id>urn:2026-12-13T04:58:17.254Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-12T12:01:37.245Z</updated>
+    <updated>2026-12-13T04:58:17.254Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How AI Is Hunting Bugs in Crypto Code and Cryptography]]></title>
+        <id>https://decrypt.co/?p=385023</id>
+        <link href="https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography"/>
+        <updated>2026-12-12T15:01:03.000Z</updated>
+        <summary type="html"><![CDATA[AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto]]></title>
         <id>https://decrypt.co/?p=385009</id>
@@ -361,16 +371,6 @@
         <link href="https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"/>
         <updated>2026-12-08T19:16:03.000Z</updated>
         <summary type="html"><![CDATA[Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.]]></summary>
-        <author>
-            <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Wants Governments to Put Legal Limits on AI Development]]></title>
-        <id>https://decrypt.co/?p=384839</id>
-        <link href="https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development"/>
-        <updated>2026-12-08T18:36:03.000Z</updated>
-        <summary type="html"><![CDATA[Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.]]></summary>
         <author>
             <name>Jose Antonio Lanz</name>
         </author>
