@@ -6,12 +6,27 @@
       "siteUrl": "https://decrypt.co/feed",
       "articles": [
         {
+          "id": "https://decrypt.co/?p=385273",
+          "author": "Tyler Warner",
+          "description": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+          "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+          "publishedOn": "2026-12-17T15:27:34.000Z",
+          "wordCount": 21095,
+          "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+          "enclosure": {
+            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png",
+            "length": "1000000",
+            "type": "image/png"
+          },
+          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg@png"
+        },
+        {
           "id": "https://decrypt.co/?p=385260",
           "author": "Jose Antonio Lanz",
           "description": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
           "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
           "publishedOn": "2026-12-16T22:15:02.000Z",
-          "wordCount": 15731,
+          "wordCount": 15742,
           "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg@png",
@@ -26,7 +41,7 @@
           "description": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
           "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
           "publishedOn": "2026-12-16T20:36:03.000Z",
-          "wordCount": 21006,
+          "wordCount": 22257,
           "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg@png",
@@ -41,7 +56,7 @@
           "description": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
           "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
           "publishedOn": "2026-12-16T19:46:03.000Z",
-          "wordCount": 15067,
+          "wordCount": 14448,
           "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg@png",
@@ -56,7 +71,7 @@
           "description": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
           "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
           "publishedOn": "2026-12-16T19:17:12.000Z",
-          "wordCount": 23836,
+          "wordCount": 25087,
           "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg@png",
@@ -71,7 +86,7 @@
           "description": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
           "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
           "publishedOn": "2026-12-16T18:19:29.000Z",
-          "wordCount": 13119,
+          "wordCount": 13130,
           "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg@png",
@@ -86,7 +101,7 @@
           "description": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
           "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
           "publishedOn": "2026-12-16T17:15:02.000Z",
-          "wordCount": 14009,
+          "wordCount": 14020,
           "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg@png",
@@ -101,7 +116,7 @@
           "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
           "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
           "publishedOn": "2026-12-16T16:18:09.000Z",
-          "wordCount": 21134,
+          "wordCount": 22385,
           "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png@png",
@@ -116,7 +131,7 @@
           "description": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
           "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
           "publishedOn": "2026-12-16T13:01:02.000Z",
-          "wordCount": 13477,
+          "wordCount": 13488,
           "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png@png",
@@ -131,7 +146,7 @@
           "description": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
           "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
           "publishedOn": "2026-12-15T22:32:00.000Z",
-          "wordCount": 14644,
+          "wordCount": 14655,
           "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/Streamer-em-Estilo-Quadrinhos-Pop-Art-gID_7.png@png",
@@ -146,7 +161,7 @@
           "description": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
           "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
           "publishedOn": "2026-12-15T20:46:03.000Z",
-          "wordCount": 14025,
+          "wordCount": 14036,
           "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-gID_7.jpg@png",
@@ -161,7 +176,7 @@
           "description": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
           "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
           "publishedOn": "2026-12-15T20:26:28.000Z",
-          "wordCount": 13764,
+          "wordCount": 13775,
           "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-05-gID_7.jpg@png",
@@ -176,7 +191,7 @@
           "description": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
           "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
           "publishedOn": "2026-12-15T19:16:03.000Z",
-          "wordCount": 11238,
+          "wordCount": 11249,
           "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png@png",
@@ -191,7 +206,7 @@
           "description": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
           "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
           "publishedOn": "2026-12-15T18:46:03.000Z",
-          "wordCount": 17511,
+          "wordCount": 16202,
           "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png@png",
@@ -206,7 +221,7 @@
           "description": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
           "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
           "publishedOn": "2026-12-15T18:16:03.000Z",
-          "wordCount": 11123,
+          "wordCount": 11130,
           "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png@png",
@@ -221,7 +236,7 @@
           "description": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
           "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
           "publishedOn": "2026-12-15T17:29:27.000Z",
-          "wordCount": 16363,
+          "wordCount": 13871,
           "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/most-traded-assets-on-decrypt-gID_7.png@png",
@@ -236,7 +251,7 @@
           "description": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
           "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
           "publishedOn": "2026-12-15T17:15:36.000Z",
-          "wordCount": 18456,
+          "wordCount": 22210,
           "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg@png",
@@ -251,7 +266,7 @@
           "description": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
           "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
           "publishedOn": "2026-12-15T15:54:09.000Z",
-          "wordCount": 20909,
+          "wordCount": 20943,
           "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg@png",
@@ -266,7 +281,7 @@
           "description": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
           "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
           "publishedOn": "2026-12-15T14:01:02.000Z",
-          "wordCount": 19991,
+          "wordCount": 20002,
           "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Hacker-hack-decrypt-style-04-gID_7.jpg@png",
@@ -281,7 +296,7 @@
           "description": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
           "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
           "publishedOn": "2026-12-15T13:38:39.000Z",
-          "wordCount": 16568,
+          "wordCount": 17813,
           "title": "Morning Minute: Will Clavicular Save Bitcoin?",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/braden-eric-peters-clavicular-decrypt-style-gID_7.jpg@png",
@@ -296,7 +311,7 @@
           "description": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
           "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
           "publishedOn": "2026-12-15T11:50:46.000Z",
-          "wordCount": 19253,
+          "wordCount": 19240,
           "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png@png",
@@ -311,7 +326,7 @@
           "description": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
           "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
           "publishedOn": "2026-12-15T11:11:07.000Z",
-          "wordCount": 15875,
+          "wordCount": 15886,
           "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png@png",
@@ -326,7 +341,7 @@
           "description": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
           "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
           "publishedOn": "2026-12-15T10:40:27.000Z",
-          "wordCount": 19425,
+          "wordCount": 23179,
           "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-decrypt-style-23-gID_7.jpg@png",
@@ -341,7 +356,7 @@
           "description": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
           "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
           "publishedOn": "2026-12-14T22:36:03.000Z",
-          "wordCount": 18803,
+          "wordCount": 18814,
           "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/Homem-Pensativo-em-Estilo-Pop-Art-gID_7.png@png",
@@ -356,7 +371,7 @@
           "description": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
           "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
           "publishedOn": "2026-12-14T22:09:44.000Z",
-          "wordCount": 14055,
+          "wordCount": 15306,
           "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg@png",
@@ -371,7 +386,7 @@
           "description": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
           "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
           "publishedOn": "2026-12-14T20:36:02.000Z",
-          "wordCount": 13807,
+          "wordCount": 13818,
           "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-gID_7.png@png",
@@ -386,7 +401,7 @@
           "description": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
           "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
           "publishedOn": "2026-12-14T19:36:04.000Z",
-          "wordCount": 16923,
+          "wordCount": 16934,
           "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/10/tom-lee-decrypt-style-04-gID_7.jpg@png",
@@ -401,7 +416,7 @@
           "description": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
           "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
           "publishedOn": "2026-12-14T19:09:41.000Z",
-          "wordCount": 13656,
+          "wordCount": 13667,
           "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/collage-3840x2160-collage-maker-collagephotoapp.com_-gID_7.png@png",
@@ -416,7 +431,7 @@
           "description": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
           "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
           "publishedOn": "2026-12-14T17:46:03.000Z",
-          "wordCount": 20572,
+          "wordCount": 21823,
           "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/10/trezor-safe-7-decrypt-style-gID_7.jpg@png",
@@ -431,7 +446,7 @@
           "description": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
           "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
           "publishedOn": "2026-12-14T17:21:18.000Z",
-          "wordCount": 19063,
+          "wordCount": 17794,
           "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/12/joe-lubin-consensys-decrypt-style-gID_7.jpg@png",
@@ -446,7 +461,7 @@
           "description": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
           "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
           "publishedOn": "2026-12-14T17:06:54.000Z",
-          "wordCount": 11995,
+          "wordCount": 13286,
           "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
@@ -461,7 +476,7 @@
           "description": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
           "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
           "publishedOn": "2026-12-14T16:23:12.000Z",
-          "wordCount": 12454,
+          "wordCount": 16208,
           "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-whale-decrypt-style-01-gID_7.png@png",
@@ -476,7 +491,7 @@
           "description": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
           "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
           "publishedOn": "2026-12-14T13:28:36.000Z",
-          "wordCount": 18878,
+          "wordCount": 22632,
           "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/05/michael-saylor-microstrategy-youtube-gID_7.png@png",
@@ -491,7 +506,7 @@
           "description": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
           "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
           "publishedOn": "2026-12-14T13:03:28.000Z",
-          "wordCount": 14920,
+          "wordCount": 14925,
           "title": "Morning Minute: Washington Turns AI on the Hackers",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png@png",
@@ -506,7 +521,7 @@
           "description": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
           "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
           "publishedOn": "2026-12-14T12:20:45.000Z",
-          "wordCount": 14936,
+          "wordCount": 14947,
           "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg@png",
@@ -521,7 +536,7 @@
           "description": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
           "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
           "publishedOn": "2026-12-14T11:28:37.000Z",
-          "wordCount": 20843,
+          "wordCount": 22094,
           "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
           "enclosure": {
             "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png",
@@ -529,36 +544,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=385038",
-          "author": "Decrypt Agent",
-          "description": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
-          "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-          "publishedOn": "2026-12-14T11:08:52.000Z",
-          "wordCount": 17967,
-          "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Vitalik-Buterin-DecryptStyle3-scaled-gID_7.jpg@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/07/Vitalik-Buterin-DecryptStyle3-scaled-gID_7.jpg@png"
-        },
-        {
-          "id": "https://decrypt.co/?p=385035",
-          "author": "Decrypt Agent",
-          "description": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-          "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-          "publishedOn": "2026-12-13T15:01:03.000Z",
-          "wordCount": 16798,
-          "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-          "enclosure": {
-            "url": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png@png",
-            "length": "1000000",
-            "type": "image/png"
-          },
-          "imageUrl": "https://img.decrypt.co/insecure/rs:fill:1024:512:1:0/plain/https://cdn.decrypt.co/wp-content/uploads/2023/11/blockchain-2-gID_1-pID_4.png@png"
         }
       ]
     }

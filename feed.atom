@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T09:03:58.445Z</id>
+    <id>urn:2026-12-17T16:09:56.934Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-17T09:03:58.445Z</updated>
+    <updated>2026-12-17T16:09:56.934Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Morning Minute: AI Takes Aim at Bitcoin’s Cryptography]]></title>
+        <id>https://decrypt.co/?p=385273</id>
+        <link href="https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography"/>
+        <updated>2026-12-17T15:27:34.000Z</updated>
+        <summary type="html"><![CDATA[Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?]]></summary>
+        <author>
+            <name>Tyler Warner</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy]]></title>
         <id>https://decrypt.co/?p=385260</id>
@@ -351,26 +361,6 @@
         <link href="https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak"/>
         <updated>2026-12-14T11:28:37.000Z</updated>
         <summary type="html"><![CDATA[Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility']]></title>
-        <id>https://decrypt.co/?p=385038</id>
-        <link href="https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility"/>
-        <updated>2026-12-14T11:08:52.000Z</updated>
-        <summary type="html"><![CDATA[Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix]]></title>
-        <id>https://decrypt.co/?p=385035</id>
-        <link href="https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix"/>
-        <updated>2026-12-13T15:01:03.000Z</updated>
-        <summary type="html"><![CDATA[Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.]]></summary>
         <author>
             <name>Decrypt Agent</name>
         </author>
