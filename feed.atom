@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-23T16:08:29.982Z</id>
+    <id>urn:2026-12-23T21:43:59.337Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-23T16:08:29.982Z</updated>
+    <updated>2026-12-23T21:43:59.337Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats]]></title>
+        <id>https://decrypt.co/?p=385622</id>
+        <link href="https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"/>
+        <updated>2026-12-23T21:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.]]></summary>
+        <author>
+            <name>Decrypt Agent</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors]]></title>
+        <id>https://decrypt.co/?p=385031</id>
+        <link href="https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"/>
+        <updated>2026-12-23T20:01:02.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.]]></summary>
+        <author>
+            <name>Ryan Gladwin</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works]]></title>
         <id>https://decrypt.co/?p=385634</id>
@@ -353,16 +373,6 @@
         <summary type="html"><![CDATA[The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.]]></summary>
         <author>
             <name>Jose Antonio Lanz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The SEC Just Blessed DeFi Lending—Without Writing a Rule]]></title>
-        <id>https://decrypt.co/?p=385310</id>
-        <link href="https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule"/>
-        <updated>2026-12-17T18:46:03.000Z</updated>
-        <summary type="html"><![CDATA[A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
         </author>
     </entry>
 </feed>
