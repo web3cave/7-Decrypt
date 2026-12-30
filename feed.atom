@@ -1,12 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-30T16:42:19.535Z</id>
+    <id>urn:2026-12-30T22:35:08.968Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-30T16:42:19.535Z</updated>
+    <updated>2026-12-30T22:35:08.968Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
-        <title type="html"><![CDATA[Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug]]></title>
+        <title type="html"><![CDATA[Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers]]></title>
+        <id>https://decrypt.co/?p=385846</id>
+        <link href="https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"/>
+        <updated>2026-12-30T20:56:52.000Z</updated>
+        <summary type="html"><![CDATA[Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude]]></title>
+        <id>https://decrypt.co/?p=385827</id>
+        <link href="https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude"/>
+        <updated>2026-12-30T18:46:04.000Z</updated>
+        <summary type="html"><![CDATA[An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok]]></title>
+        <id>https://decrypt.co/?p=385814</id>
+        <link href="https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"/>
+        <updated>2026-12-30T17:46:32.000Z</updated>
+        <summary type="html"><![CDATA[SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.]]></summary>
+        <author>
+            <name>Jose Antonio Lanz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs]]></title>
+        <id>https://decrypt.co/?p=385812</id>
+        <link href="https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"/>
+        <updated>2026-12-30T17:01:02.000Z</updated>
+        <summary type="html"><![CDATA[The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.]]></summary>
+        <author>
+            <name>Decrypt Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software]]></title>
         <id>https://decrypt.co/?p=385809</id>
         <link href="https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"/>
         <updated>2026-12-30T16:36:58.000Z</updated>
@@ -293,66 +333,6 @@
         <summary type="html"><![CDATA[Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.]]></summary>
         <author>
             <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats]]></title>
-        <id>https://decrypt.co/?p=385622</id>
-        <link href="https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"/>
-        <updated>2026-12-23T21:01:03.000Z</updated>
-        <summary type="html"><![CDATA[Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors]]></title>
-        <id>https://decrypt.co/?p=385031</id>
-        <link href="https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"/>
-        <updated>2026-12-23T20:01:02.000Z</updated>
-        <summary type="html"><![CDATA[Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.]]></summary>
-        <author>
-            <name>Ryan Gladwin</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works]]></title>
-        <id>https://decrypt.co/?p=385634</id>
-        <link href="https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works"/>
-        <updated>2026-12-23T14:34:13.000Z</updated>
-        <summary type="html"><![CDATA[A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever']]></title>
-        <id>https://decrypt.co/?p=385630</id>
-        <link href="https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"/>
-        <updated>2026-12-23T13:16:26.000Z</updated>
-        <summary type="html"><![CDATA[Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).]]></summary>
-        <author>
-            <name>Tyler Warner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room]]></title>
-        <id>https://decrypt.co/?p=385612</id>
-        <link href="https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room"/>
-        <updated>2026-12-23T12:40:51.000Z</updated>
-        <summary type="html"><![CDATA[Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.]]></summary>
-        <author>
-            <name>Decrypt Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial]]></title>
-        <id>https://decrypt.co/?p=385626</id>
-        <link href="https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial"/>
-        <updated>2026-12-23T11:38:12.000Z</updated>
-        <summary type="html"><![CDATA[The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.]]></summary>
-        <author>
-            <name>Decrypt Agent</name>
         </author>
     </entry>
 </feed>
